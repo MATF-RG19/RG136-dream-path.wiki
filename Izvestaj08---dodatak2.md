@@ -1,0 +1,1 @@
+Prilikom pokretanja programa prvih nekoliko sekundi je potpuni mrak nakon cega se pali osvetljenje. U fajlu main se nalazi deo koda koji se odnosi na taj deo. Takodje na svakih pet sekundi funkcije kretanja se zamenjuju, odnosno kretanje na levo i desno menjaju mesta(napred i nazad). U fajlu genFuncs je implementiran taj deo.
