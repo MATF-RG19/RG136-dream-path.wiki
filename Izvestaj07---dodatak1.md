@@ -1,1 +1,0 @@
-Implementirana je funkcija pomeranja misa, ali su i dalje zadrzane kontrole na W,S,A,D jer kad izadje kursor iz okvira prozora kamera staje. iz tog razloga je bolje uvecati ekran na fullscreen da bi se to izbeglo. Deo koda koji se odnosi na mis je u fajlu genFuncs. Takodje implementirana je mogucnost random genererisanja staze svaki put kad se pokrene program.
