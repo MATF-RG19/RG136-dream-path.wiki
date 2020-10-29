@@ -1,4 +1,0 @@
-Prvo je izvrsena inicijalizacija GLUTA, postavljeno je osvetljenje i dodeljene su funkcije za upravljanje tastaturom. Postavio sam jedan kvadrat cisto da bi se primetilo kretanje kamere posto jos uvek nisam nikakve staze postavio. Program sam razdvojio u dva foldera: headers i src. U src folderu se nalazi izvorni kod programa koji sam opet podelio u vise fajlova zbog bolje preglednosti. U headers folderu su fajlovi koji sadrze zaglavlja, globalne promenljive i prototipove funkcija. Za kompilaciju programa ispisan je Makefile. Kako se sve koristi napisano je u README fajlu. Napravljen je i folder Video u kome ce se nalaziti snimci trenutnog stanja programa. Obelezavacu ih nazivima verzija1, verzija2...
-
-Dalji plan je da se napravi okruzenje. Planirao sam da se radnja odvija u svemiru koja ce sadrzati neku zvezdu.
-
